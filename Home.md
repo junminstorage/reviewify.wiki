@@ -5,6 +5,7 @@ Here we can do brainstorm and organize some of our thoughts.
 The parse component is actually the analytic engine of this project, it involves data parse, text mining, and statistics modeling. 
 
 Couple good research articles for us to start:
+
 1. Mining and Summarizing Customer Reviews 
    http://www.cs.uic.edu/~liub/publications/kdd04-revSummary.pdf
 
@@ -18,9 +19,13 @@ Couple good research articles for us to start:
    http://cacm.acm.org/blogs/blog-cacm/153962-data-mining-product-reviews/fulltext
 
 Based on the above articles, the consumer reviews data mining normally involves those steps:
+
 1. feature extraction
+
 2. POS analysis
+
 3. sentimental analysis
+
 4. overall rating score
 
 So far the pros and cons array we have in parse is on the right track. However we have few open questions:
