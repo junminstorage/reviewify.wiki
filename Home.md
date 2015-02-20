@@ -2,14 +2,14 @@ Welcome to the reviewify wiki!
 
 Here we can do brainstorm and organize some of our thoughts.
 
-The parse component is actually the analytic engine of this project, it involves data parse, text mining, and statistics modeling. 
+The parser component is actually the analytics engine of this project, it involves data parsing, text mining, and statistics modeling. 
 
 Couple good research articles for us to start:
 
 1. Mining and Summarizing Customer Reviews 
    http://www.cs.uic.edu/~liub/publications/kdd04-revSummary.pdf
 
-2. Detection andSummarizationofGenuineReviewusingVisual DataMining
+2. Detection and SummarizationofGenuineReviewusingVisual DataMining
    http://research.ijcaonline.org/volume43/number11/pxc3878522.pdf
 
 3. Feature-based Customer Review Mining
