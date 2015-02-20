@@ -6,13 +6,16 @@ The parse component is actually the analytic engine of this project, it involves
 
 Couple good research articles for us to start:
 1. Mining and Summarizing Customer Reviews 
- http://www.cs.uic.edu/~liub/publications/kdd04-revSummary.pdf
+   http://www.cs.uic.edu/~liub/publications/kdd04-revSummary.pdf
+
 2. Detection andSummarizationofGenuineReviewusingVisual DataMining
-http://research.ijcaonline.org/volume43/number11/pxc3878522.pdf
+   http://research.ijcaonline.org/volume43/number11/pxc3878522.pdf
+
 3. Feature-based Customer Review Mining
- http://nlp.stanford.edu/courses/cs224n/2007/fp/johnnyw-hengren.pdf
+   http://nlp.stanford.edu/courses/cs224n/2007/fp/johnnyw-hengren.pdf
+
 4. Data Mining Product Reviews
-http://cacm.acm.org/blogs/blog-cacm/153962-data-mining-product-reviews/fulltext
+   http://cacm.acm.org/blogs/blog-cacm/153962-data-mining-product-reviews/fulltext
 
 Based on the above articles, the consumer reviews data mining normally involves those steps:
 1. feature extraction
