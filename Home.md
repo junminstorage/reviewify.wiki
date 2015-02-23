@@ -1,4 +1,4 @@
-Reviewify Analystics Engine Pipeline
+Reviewify Analytics Engine Pipeline
 
 https://docs.google.com/drawings/d/1LBlxjoiTpVdi2AJoAJbvMP9wVu0uOP2CxMh_UpKYfiE
 
