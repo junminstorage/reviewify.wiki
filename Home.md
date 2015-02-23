@@ -1,4 +1,6 @@
-![Reviewify Analystics Engine Pipeline](https://docs.google.com/drawings/d/1LBlxjoiTpVdi2AJoAJbvMP9wVu0uOP2CxMh_UpKYfiE)
+Reviewify Analystics Engine Pipeline
+
+https://docs.google.com/drawings/d/1LBlxjoiTpVdi2AJoAJbvMP9wVu0uOP2CxMh_UpKYfiE
 
 Welcome to the reviewify wiki!
 
