@@ -22,6 +22,9 @@ Couple good research articles for us to start:
 4. Data Mining Product Reviews
    http://cacm.acm.org/blogs/blog-cacm/153962-data-mining-product-reviews/fulltext
 
+5. Mining product opinions and reviews
+http://www.slideshare.net/felipemattosinho/mining-product-opinions-and-reviews-on-the-web?related=1
+
 Based on the above articles, the consumer reviews data mining normally involves those steps:
 
 1. feature extraction
